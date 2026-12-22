@@ -1,13 +1,13 @@
-# Hi, I'm Arman
+<img src="art/arman.png" width="100%" alt="Arman, full-stack engineer and founder based in India. Building CollaboraOne.">
 
-I'm a full-stack engineer and founder based in India. I'm building [CollaboraOne](https://collaboraone.com), an AI project management tool that turns client briefs into tasks for studios and agencies.
+## Selected work
 
-## Selected projects
+<a href="https://collaboraone.com"><img width="49%" src="art/01.png" alt="CollaboraOne — Turn client briefs into tasks and manage agency projects."></a> <a href="https://eclipseui.vercel.app"><img width="49%" src="art/02.png" alt="MoonX — Explore brand identities, campaigns and studio work."></a>
 
-| Project | What you can do | Built with |
-| :--- | :--- | :--- |
-| [TransitOps](https://github.com/Arman-dev-1/TransitOps) | Coordinate drivers, assign vehicles to trips, and track maintenance in one dashboard. | Next.js, TypeScript |
-| [ToneCraft](https://github.com/Arman-dev-1/ToneCraft) | Select a passage and adjust how formal or concise it sounds. | React, Express, Mistral AI |
-| [Excel Importer](https://github.com/Arman-dev-1/Xlsx-Document_uploader) | Upload Excel spreadsheets and save their rows as database records. | Next.js, TypeScript, Node.js |
+<a href="https://verdant-six-alpha.vercel.app"><img width="49%" src="art/03.png" alt="Verdant — Browse a design studio’s projects and services."></a> <a href="https://github.com/Arman-dev-1/MotionCAPTCHA"><img width="49%" src="art/04.png" alt="MotionCAPTCHA — Track a moving checkbox after its mark disappears."></a>
 
-I also contribute to [Corsair](https://github.com/corsairdev/corsair), an open-source project that connects AI agents to other apps.
+<a href="https://properties.thenomedia.com"><img width="49%" src="art/05.png" alt="The No Properties — Explore waterfront apartments in a 12-story 3D tour."></a> <a href="https://jackets.thenomedia.com"><img width="49%" src="art/06.png" alt="The No Jackets — Explore insulated puffers, bombers and technical shells."></a>
+
+---
+
+**Building [CollaboraOne](https://collaboraone.com)** · Contributing to [Corsair](https://github.com/corsairdev/corsair) · Working with TypeScript, React and Next.js
